@@ -1,8 +1,8 @@
-\# My first repository
+# My first repository
 
 
 
-Hello. My name is \*Joshua\* and this is my first project.
+Hello. My name is *Joshua* and this is my first project.
 
 
 
@@ -16,7 +16,7 @@ Here are three things that i like:
 
 
 
-\*\*See you soon!\*\*
+**See you soon!**
 
 
 
